@@ -19,6 +19,7 @@ A curated list of awesome works in Routing LLMs paradigm
 | Cloudflare AI Gateway Auto Router | Cloudflare | Classifies the task and its difficulty, then ranks eligible models by expected response quality and cost. | [Documentation](https://developers.cloudflare.com/ai-gateway/features/routing/auto-router/) · [Engineering blog](https://blog.cloudflare.com/auto-router/) |
 | Not Diamond Model Router | Not Diamond | Given the messages and a caller-specified model pool, returns a recommended model ID based on quality, cost, or latency preferences. | [Documentation](https://docs.notdiamond.ai/reference/token_model_select_v2_modelrouter_modelselect_post) · [External evaluation](https://openreview.net/pdf?id=9HsaIi4ngF) |
 | NVIDIA NeMo Switchyard | NVIDIA | Routes agent requests across model endpoints using configurable policies. Its escalation policy switches a session to a stronger model when a judge detects the same failure on consecutive turns. | [Documentation](https://github.com/NVIDIA-NeMo/Switchyard/blob/main/docs/routing_algorithms/overview.md) · [Engineering blog](https://developer.nvidia.com/blog/route-ai-agent-workloads-across-models-with-nvidia-nemo-switchyard/) |
+| Weflayr Adaptive Router | Weflayr | Benchmarks candidate models on the caller’s own past calls, then for each new request finds the most similar benchmarked calls and ranks models by their verdicts under a quality or cost objective. | [Documentation](https://docs.weflayr.com/concepts/routing) · [Engineering blog](https://weflayr.com/blog/adaptive-routing/) |
 
 ## Survey
 
