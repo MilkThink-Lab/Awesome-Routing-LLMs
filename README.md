@@ -23,6 +23,7 @@ A curated list of awesome works in Routing LLMs paradigm
 | Manifest LLM Gateway | Manifest | Routes `auto` requests to the default model unless a request header matches a custom rule. Each tier supports up to five fallbacks. | [Documentation](https://manifest.build/llm-gateway/docs/llm-gateway) · [Source code](https://github.com/mnfst/llm-gateway) |
 | NEXUS AI | Antonio Fallea | Selects a model using task-specific quality scores and estimated costs, subject to budget, latency, and locality constraints. | [GitHub](https://github.com/antofallea/nexus-ai) · [Documentation](https://github.com/antofallea/nexus-ai/blob/main/docs/gateway.md) |
 | Kaeso | Logicplanes | Uses a decision model to classify requests and route each class to a different model. It can also route by cost, latency, or load. | [Documentation](https://docs.kaeso.app/concepts/alias-routes) |
+| MartLLM | MartLLM | Sends each request to one of the providers selling the requested model, chosen by the key's setting (Auto, lowest price or fastest), and retries another provider when a call fails before any output. On chat completions with no fallback list of the caller's own, a request no provider can serve goes to the closest working model whose input and output prices are no higher. | [Documentation](https://martllm.com/docs/models-and-routing) · [Routing guide](https://martllm.com/guides/smart-llm-routing) |
 
 ## Survey
 
