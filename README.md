@@ -20,6 +20,7 @@ A curated list of awesome works in Routing LLMs paradigm
 | Not Diamond Model Router | Not Diamond | Given the messages and a caller-specified model pool, returns a recommended model ID based on quality, cost, or latency preferences. | [Documentation](https://docs.notdiamond.ai/reference/token_model_select_v2_modelrouter_modelselect_post) · [External evaluation](https://openreview.net/pdf?id=9HsaIi4ngF) |
 | NVIDIA NeMo Switchyard | NVIDIA | Routes agent requests across model endpoints using configurable policies. Its escalation policy switches a session to a stronger model when a judge detects the same failure on consecutive turns. | [Documentation](https://github.com/NVIDIA-NeMo/Switchyard/blob/main/docs/routing_algorithms/overview.md) · [Engineering blog](https://developer.nvidia.com/blog/route-ai-agent-workloads-across-models-with-nvidia-nemo-switchyard/) |
 | Weflayr Adaptive Router | Weflayr | Uses benchmark results from similar past requests to select a model based on the caller’s quality and cost preferences. | [Documentation](https://docs.weflayr.com/concepts/routing) · [Engineering blog](https://weflayr.com/blog/adaptive-routing/) |
+| Manifest LLM Gateway | Manifest | Routes `auto` requests to the default model unless a request header matches a custom rule. Each tier supports up to five fallbacks. | [Documentation](https://manifest.build/llm-gateway/docs/llm-gateway) · [Source code](https://github.com/mnfst/llm-gateway) |
 
 ## Survey
 
