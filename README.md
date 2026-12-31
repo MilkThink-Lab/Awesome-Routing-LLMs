@@ -22,6 +22,7 @@ A curated list of awesome works in Routing LLMs paradigm
 | Weflayr Adaptive Router | Weflayr | Uses benchmark results from similar past requests to select a model based on the caller’s quality and cost preferences. | [Documentation](https://docs.weflayr.com/concepts/routing) · [Engineering blog](https://weflayr.com/blog/adaptive-routing/) |
 | Manifest LLM Gateway | Manifest | Routes `auto` requests to the default model unless a request header matches a custom rule. Each tier supports up to five fallbacks. | [Documentation](https://manifest.build/llm-gateway/docs/llm-gateway) · [Source code](https://github.com/mnfst/llm-gateway) |
 | NEXUS AI | Antonio Fallea | Selects a model using task-specific quality scores and estimated costs, subject to budget, latency, and locality constraints. | [GitHub](https://github.com/antofallea/nexus-ai) · [Documentation](https://github.com/antofallea/nexus-ai/blob/main/docs/gateway.md) |
+| free-llm-router | TJ NOVA LTD | Zero-dependency OpenAI-compatible local proxy unifying free-tier LLM APIs (NVIDIA NIM, Groq, OpenRouter, Gemini, Cohere, Cerebras) with 60s/8h/72h tiered 429 cooldown failover and SSE streaming. | [GitHub](https://github.com/tj-nova-ltd/free-llm-router) · [PyPI](https://pypi.org/project/llm-cooldown-router/) |
 | Kaeso | Logicplanes | Uses a decision model to classify requests and route each class to a different model. It can also route by cost, latency, or load. | [Documentation](https://docs.kaeso.app/concepts/alias-routes) |
 
 ## Survey
