@@ -23,6 +23,7 @@ A curated list of awesome works in Routing LLMs paradigm
 | Manifest LLM Gateway | Manifest | Routes `auto` requests to the default model unless a request header matches a custom rule. Each tier supports up to five fallbacks. | [Documentation](https://manifest.build/llm-gateway/docs/llm-gateway) · [Source code](https://github.com/mnfst/llm-gateway) |
 | NEXUS AI | Antonio Fallea | Selects a model using task-specific quality scores and estimated costs, subject to budget, latency, and locality constraints. | [GitHub](https://github.com/antofallea/nexus-ai) · [Documentation](https://github.com/antofallea/nexus-ai/blob/main/docs/gateway.md) |
 | Kaeso | Logicplanes | Uses a decision model to classify requests and route each class to a different model. It can also route by cost, latency, or load. | [Documentation](https://docs.kaeso.app/concepts/alias-routes) |
+| inference.watch Private Meta-Router | inference.watch | Routes OpenAI- and Anthropic-compatible inference requests across 20 decentralized AI and hardware-TEE pools using EMA latency, exponential failure backoff, anti-scam quote quarantine, and caller-selected routing modes (`cheapest`, `balanced`, `tee`, or `reliable`). | [Website](https://inference.watch/private) · [Documentation](https://inference.watch/private/skill.md) · [OpenAPI](https://inference.watch/openapi.json) |
 
 ## Survey
 
